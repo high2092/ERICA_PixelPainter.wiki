@@ -12,8 +12,8 @@ java Main
 
 ## Enjoy
 
- 화면 구성은 다음과 같습니다.
-![rr](./rr.png)
+ 화면 구성은 다음과 같습니다.<br>
+![rr](https://user-images.githubusercontent.com/55306894/71316251-0da54380-24b0-11ea-94ba-25bf240e0063.png)
 
 <br>① 캔버스
 1. 캔버스는 그림을 그릴 공간입니다.
@@ -54,4 +54,6 @@ java Main
 <br>&nbsp; · 초기화
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 버튼을 누르면, 모든 픽셀의 색이 초기화됩니다.
 
+<br>⑦ 상태창
+1. 현재 모드, 마우스 위치, 마우스 왼쪽이 눌린 상태인지 알려줍니다.
 <br>

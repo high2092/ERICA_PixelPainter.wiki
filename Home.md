@@ -60,4 +60,7 @@ java Main
 <br>○ 툴바
 1. File
 <br>&nbsp; · 그림을 저장하고, 불러올 수 있습니다.
-<br>
+
+## Learn
+&nbsp;&nbsp;GUI와 객체 지향 프로그래밍을 처음 접하시는 분들께는 소스 코드를 분석해보는 것도 추천합니다.<br>
+&nbsp;&nbsp;공부하다가 궁금한 것이 생기면 다음 이메일로 연락 바랍니다. high092@naver.com
